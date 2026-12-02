@@ -6,8 +6,8 @@ import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
 
-import clase.ListaVenta;
-import clase.Lista_Stock;
+import lista.ListaVenta;
+import lista.Lista_Stock;
 
 import javax.swing.JLabel;
 import java.awt.Font;
@@ -71,22 +71,28 @@ public class Diseño_Ventana_Principal extends JFrame implements ActionListener 
 			contentPane.add(lblNewLabel);
 		}
 		{
-			btnNewButton = new JButton("Ir al manejo de stock\r\n");
+			btnNewButton = new JButton("<html><center>Ir al registro de<br>mantenimiento del inventario</center></html>\r\n");
 			btnNewButton.addActionListener(this);
-			btnNewButton.setBounds(157, 103, 172, 44);
+			btnNewButton.setBounds(157, 103, 172, 57);
 			contentPane.add(btnNewButton);
 		}
 		{
-			btnIrAReportar = new JButton("Ir a reportar la ventas");
+			btnIrAReportar = new JButton("Ir al reportar la ventas");
 			btnIrAReportar.addActionListener(this);
-			btnIrAReportar.setBounds(157, 182, 172, 44);
+			btnIrAReportar.setBounds(157, 170, 172, 44);
 			contentPane.add(btnIrAReportar);
 		}
 		{
 			lblNewLabel_1 = new JLabel("");
-			lblNewLabel_1.setIcon(new ImageIcon(Diseño_Ventana_Principal.class.getResource("/Imagen/logo empresa.jpg")));
+			lblNewLabel_1.setIcon(new ImageIcon("C:\\Users\\geron\\eclipse-workspace\\ejercicio1\\Imagen\\logo empresa.jpg"));
 			lblNewLabel_1.setBounds(393, 0, 101, 103);
 			contentPane.add(lblNewLabel_1);
+		}
+		{
+			btnNewButton_1 = new JButton("Ir al historial de ventas");
+			btnNewButton_1.addActionListener(this);
+			btnNewButton_1.setBounds(157, 224, 172, 42);
+			contentPane.add(btnNewButton_1);
 		}
 
 	}
@@ -99,8 +105,12 @@ public class Diseño_Ventana_Principal extends JFrame implements ActionListener 
 	private JMenu mnNewMenu_1;
 	private JMenuItem mntmNewMenuItem_1;
 	private JLabel lblNewLabel_1;
+	private JButton btnNewButton_1;
 	
 	public void actionPerformed(ActionEvent e) {
+		if (e.getSource() == btnNewButton_1) {
+			do_btnNewButton_1_actionPerformed(e);
+		}
 		if (e.getSource() == mntmNewMenuItem_1) {
 			do_mntmNewMenuItem_1_actionPerformed(e);
 		}
@@ -130,4 +140,10 @@ public class Diseño_Ventana_Principal extends JFrame implements ActionListener 
 		this.dispose();
 		
 	}
+	protected void do_btnNewButton_1_actionPerformed(ActionEvent e) {
+		Diseño_historialVentas dhv=new Diseño_historialVentas();
+		dhv.setVisible(true);
+		this.dispose();
+	}
 }
+

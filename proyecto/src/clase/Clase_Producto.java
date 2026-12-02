@@ -12,7 +12,7 @@ public class Clase_Producto {
 		this.nombre=nom;
 		this.precio=pre;
 		this.stock=stoc;
-		this.stockMin=stockMin;
+		this.stockMin=stockMin;	
 		
 		
 	}
