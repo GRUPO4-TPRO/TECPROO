@@ -30,8 +30,10 @@ import java.awt.event.ItemEvent;
 import javax.swing.JMenuBar;
 import javax.swing.JMenu;
 import javax.swing.JMenuItem;
+import java.awt.event.MouseListener;
+import java.awt.event.MouseEvent;
 
-public class Diseno_venta extends JFrame implements ActionListener, ItemListener {
+public class Diseno_venta extends JFrame implements ActionListener, ItemListener, MouseListener {
 
 	private static final long serialVersionUID = 1L;
 	private JPanel contentPane;
@@ -57,7 +59,7 @@ public class Diseno_venta extends JFrame implements ActionListener, ItemListener
 		this.lisV=lisV;
 		
 		setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
-		setBounds(100, 100, 649, 535);
+		setBounds(100, 100, 672, 620);
 		contentPane = new JPanel();
 		contentPane.setBorder(new EmptyBorder(5, 5, 5, 5));
 		setContentPane(contentPane);
@@ -69,18 +71,18 @@ public class Diseno_venta extends JFrame implements ActionListener, ItemListener
 		}
 		{
 			lblCliente = new JLabel("DNI Cliente");
-			lblCliente.setBounds(336, 50, 56, 12);
+			lblCliente.setBounds(370, 50, 93, 12);
 			contentPane.add(lblCliente);
 		}
 		{
-			lblNewLabel_2 = new JLabel("<html><center>Descripcion<br>del producto</center></html>");
-			lblNewLabel_2.setBounds(21, 189, 77, 52);
+			lblNewLabel_2 = new JLabel("<html><center>Observación</center></html>");
+			lblNewLabel_2.setBounds(21, 194, 77, 29);
 			contentPane.add(lblNewLabel_2);
 		}
 		{
 			txtCliente = new JTextField();
 			txtCliente.setColumns(10);
-			txtCliente.setBounds(402, 47, 166, 18);
+			txtCliente.setBounds(469, 47, 166, 18);
 			contentPane.add(txtCliente);
 		}
 		{
@@ -90,9 +92,9 @@ public class Diseno_venta extends JFrame implements ActionListener, ItemListener
 			contentPane.add(txtDescrip);
 		}
 		{
-			btnNewButton = new JButton("Ingresar");
+			btnNewButton = new JButton("Registrar");
 			btnNewButton.addActionListener(this);
-			btnNewButton.setBounds(336, 191, 232, 35);
+			btnNewButton.setBounds(21, 249, 281, 35);
 			contentPane.add(btnNewButton);
 		}
 		{
@@ -108,9 +110,9 @@ public class Diseno_venta extends JFrame implements ActionListener, ItemListener
 		}
 		
 		{
-			btnirAEl = new JButton("<html><center>mantenimiento<br>del inventario</center></html>");
+			btnirAEl = new JButton("<html><center>Gestión de <br>inventario</center></html>");
 			btnirAEl.addActionListener(this);
-			btnirAEl.setBounds(240, 428, 111, 44);
+			btnirAEl.setBounds(402, 536, 111, 44);
 			contentPane.add(btnirAEl);
 		}
 
@@ -119,15 +121,16 @@ public class Diseno_venta extends JFrame implements ActionListener, ItemListener
 			lblTotal.setFont(new Font("Tahoma", Font.PLAIN, 17));
 			lblTotal.setBackground(new Color(240, 240, 240));
 			lblTotal.setForeground(new Color(0, 0, 0));
-			lblTotal.setBounds(21, 468, 354, 20);
+			lblTotal.setBounds(10, 560, 354, 20);
 			contentPane.add(lblTotal);
 		}
 		{
 			scrollPane = new JScrollPane();
-			scrollPane.setBounds(10, 245, 558, 173);
+			scrollPane.setBounds(21, 296, 626, 228);
 			contentPane.add(scrollPane);
 			{
 				txtS = new JTable();
+				txtS.addMouseListener(this);
 				scrollPane.setViewportView(txtS);
 				
 			}
@@ -169,61 +172,61 @@ public class Diseno_venta extends JFrame implements ActionListener, ItemListener
 			contentPane.add(txtCod);
 		}
 		{
-			lblcodigoproducto = new JLabel("<html><center>Codigo<br>Producto</center></html>");
-			lblcodigoproducto.setBounds(21, 120, 46, 29);
+			lblcodigoproducto = new JLabel("<html><center>Código<br>Producto</center></html>");
+			lblcodigoproducto.setBounds(21, 120, 65, 29);
 			contentPane.add(lblcodigoproducto);
 		}
 		{
 			btnNewButton_1 = new JButton("Buscar cliente\r\n");
 			btnNewButton_1.addActionListener(this);
-			btnNewButton_1.setBounds(336, 72, 232, 20);
+			btnNewButton_1.setBounds(370, 72, 265, 20);
 			contentPane.add(btnNewButton_1);
 		}
 		{
 			lblNombre = new JLabel("Nombre\r\n");
-			lblNombre.setBounds(336, 102, 46, 12);
+			lblNombre.setBounds(370, 104, 70, 12);
 			contentPane.add(lblNombre);
 		}
 		{
 			lblApellido = new JLabel("Apellido");
-			lblApellido.setBounds(336, 139, 46, 12);
+			lblApellido.setBounds(370, 139, 70, 12);
 			contentPane.add(lblApellido);
 		}
 		{
 			lblCorreo = new JLabel("Correo");
-			lblCorreo.setBounds(336, 166, 40, 12);
+			lblCorreo.setBounds(370, 166, 70, 13);
 			contentPane.add(lblCorreo);
 		}
 		{
 			txtNom_cliente = new JTextField();
 			txtNom_cliente.setEditable(false);
 			txtNom_cliente.setColumns(10);
-			txtNom_cliente.setBounds(402, 99, 166, 18);
+			txtNom_cliente.setBounds(469, 104, 166, 18);
 			contentPane.add(txtNom_cliente);
 		}
 		{
 			txtAp_cliente = new JTextField();
 			txtAp_cliente.setEditable(false);
 			txtAp_cliente.setColumns(10);
-			txtAp_cliente.setBounds(402, 136, 166, 18);
+			txtAp_cliente.setBounds(469, 131, 166, 18);
 			contentPane.add(txtAp_cliente);
 		}
 		{
 			txtCorreo_cliente = new JTextField();
 			txtCorreo_cliente.setEditable(false);
 			txtCorreo_cliente.setColumns(10);
-			txtCorreo_cliente.setBounds(402, 163, 166, 18);
+			txtCorreo_cliente.setBounds(469, 161, 166, 18);
 			contentPane.add(txtCorreo_cliente);
 		}
 		{
-			btnNewButton_2 = new JButton("Limpiar");
+			btnNewButton_2 = new JButton("Limpiar Datos");
 			btnNewButton_2.addActionListener(this);
-			btnNewButton_2.setBounds(485, 428, 83, 44);
+			btnNewButton_2.setBounds(370, 194, 265, 29);
 			contentPane.add(btnNewButton_2);
 		}
 		{
 			menuBar = new JMenuBar();
-			menuBar.setBounds(2, 0, 633, 22);
+			menuBar.setBounds(4, 0, 696, 22);
 			contentPane.add(menuBar);
 			{
 				mnNewMenu = new JMenu("File");
@@ -249,7 +252,7 @@ public class Diseno_venta extends JFrame implements ActionListener, ItemListener
 		{
 			btnNewButton_3 = new JButton("<html><center>ir al historial<br>de ventas</center></html>");
 			btnNewButton_3.addActionListener(this);
-			btnNewButton_3.setBounds(361, 428, 114, 44);
+			btnNewButton_3.setBounds(533, 536, 114, 44);
 			contentPane.add(btnNewButton_3);
 		}
 	}
@@ -330,8 +333,11 @@ public class Diseno_venta extends JFrame implements ActionListener, ItemListener
 	                if (cant > p.get_stock()) {
 	                    JOptionPane.showMessageDialog(this, "cantidad insuficiente en el stock \n"
 	                            + "stock actual: " + p.get_stock() + " " + p.get_nom());
-	                } else {
-	                	
+	                }
+	                else if(cant <= 0) {
+	                	JOptionPane.showMessageDialog(this, "La cantidad debe ser positiva.");
+	                }
+	                else {
 	                    int nuevoStock = p.get_stock() - cant;
 	                    le.Modificar(p.get_cod(), p.get_nom(), p.get_precio(), nuevoStock, p.get_stockMin());
 
@@ -378,8 +384,13 @@ public class Diseno_venta extends JFrame implements ActionListener, ItemListener
 			do_combi_itemStateChanged(e);
 		}
 	}
+	// AGREGANDO AUTOMATICAMENTE EL CODIGO A TXTCOD
 	protected void do_combi_itemStateChanged(ItemEvent e) {
+		String txt = combi.getSelectedItem().toString();
+		int indiceGuion= txt.indexOf('-');
+		String codigo = txt.substring(0, indiceGuion);
 		
+		txtCod.setText(codigo);
 	}
 	public void llenar_combo() {
 		combi.removeAllItems();
@@ -401,6 +412,9 @@ public class Diseno_venta extends JFrame implements ActionListener, ItemListener
         modeloVentas.setRowCount(0);
 	}
 	protected void do_btnNewButton_1_actionPerformed(ActionEvent e) {
+		BuscarCliente();
+	}
+	public void BuscarCliente() {
 		if(txtCliente.getText().trim().isEmpty()) {
 			JOptionPane.showMessageDialog(this,"Necesitas ingresar el DNI para poder buscar","ADVERTENCIA",JOptionPane.WARNING_MESSAGE);
 		}
@@ -443,6 +457,29 @@ public class Diseno_venta extends JFrame implements ActionListener, ItemListener
 		Diseño_historialVentas dhv=new Diseño_historialVentas();
 		dhv.setVisible(true);
 		this.dispose();
+	}
+	public void mouseClicked(MouseEvent e) {
+		if (e.getSource() == txtS) {
+			do_txtS_mouseClicked(e);
+		}
+	}
+	public void mouseEntered(MouseEvent e) {
+	}
+	public void mouseExited(MouseEvent e) {
+	}
+	public void mousePressed(MouseEvent e) {
+	}
+	public void mouseReleased(MouseEvent e) {
+	}
+	protected void do_txtS_mouseClicked(MouseEvent e) {
+		int fila = txtS.getSelectedRow();
+		txtIdVent.setText(String.valueOf(txtS.getValueAt(fila, 0)));
+		txtCod.setText(String.valueOf(txtS.getValueAt(fila, 2)));
+		txtCliente.setText(String.valueOf(txtS.getValueAt(fila, 3)));
+		txtDescrip.setText(String.valueOf(txtS.getValueAt(fila, 4)));
+		txtCantidad.setText(String.valueOf(txtS.getValueAt(fila, 5)));
+		
+		BuscarCliente();
 	}
 }
 

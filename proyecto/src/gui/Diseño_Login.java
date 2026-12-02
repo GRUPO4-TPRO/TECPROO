@@ -84,7 +84,7 @@ public class Diseño_Login extends JDialog implements ActionListener {
 		}
 		{
 			lblNewLabel_1 = new JLabel("");
-			lblNewLabel_1.setIcon(new ImageIcon("C:\\Users\\geron\\eclipse-workspace\\ejercicio1\\Imagen\\llavesita.jpg"));
+			lblNewLabel_1.setIcon(new ImageIcon(Diseño_Login.class.getResource("/Imagen/llavesita.jpg")));
 			lblNewLabel_1.setBounds(198, 20, 81, 27);
 			contentPanel.add(lblNewLabel_1);
 		}

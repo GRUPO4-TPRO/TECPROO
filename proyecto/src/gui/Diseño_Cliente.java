@@ -45,65 +45,65 @@ public class Diseño_Cliente extends JDialog implements ActionListener {
 	 */
 	public Diseño_Cliente() {
 		setTitle("Registro del cliente");
-		setBounds(100, 100, 405, 334);
+		setBounds(100, 100, 327, 338);
 		getContentPane().setLayout(new BorderLayout());
 		contentPanel.setBorder(new EmptyBorder(5, 5, 5, 5));
 		getContentPane().add(contentPanel, BorderLayout.CENTER);
 		contentPanel.setLayout(null);
 		{
 			JLabel lblNewLabel = new JLabel("DNI\r\n");
-			lblNewLabel.setBounds(29, 89, 32, 12);
+			lblNewLabel.setBounds(29, 89, 75, 12);
 			contentPanel.add(lblNewLabel);
 		}
 		{
 			JLabel lblNombre = new JLabel("Nombre");
-			lblNombre.setBounds(29, 111, 44, 12);
+			lblNombre.setBounds(29, 111, 75, 12);
 			contentPanel.add(lblNombre);
 		}
 		{
 			JLabel lblApellido = new JLabel("Apellido");
-			lblApellido.setBounds(29, 142, 44, 12);
+			lblApellido.setBounds(29, 142, 75, 12);
 			contentPanel.add(lblApellido);
 		}
 		{
 			JLabel lblCorreo = new JLabel("Correo");
-			lblCorreo.setBounds(29, 170, 44, 12);
+			lblCorreo.setBounds(29, 170, 75, 12);
 			contentPanel.add(lblCorreo);
 		}
 		{
 			txtDNI = new JTextField();
-			txtDNI.setBounds(83, 86, 148, 18);
+			txtDNI.setBounds(122, 86, 148, 18);
 			contentPanel.add(txtDNI);
 			txtDNI.setColumns(10);
 		}
 		{
 			txtNombre = new JTextField();
 			txtNombre.setColumns(10);
-			txtNombre.setBounds(83, 111, 148, 18);
+			txtNombre.setBounds(122, 108, 148, 18);
 			contentPanel.add(txtNombre);
 		}
 		{
 			txtApellido = new JTextField();
 			txtApellido.setColumns(10);
-			txtApellido.setBounds(83, 139, 148, 18);
+			txtApellido.setBounds(122, 139, 148, 18);
 			contentPanel.add(txtApellido);
 		}
 		{
 			txtCorreo = new JTextField();
 			txtCorreo.setColumns(10);
-			txtCorreo.setBounds(83, 167, 148, 18);
+			txtCorreo.setBounds(122, 167, 148, 18);
 			contentPanel.add(txtCorreo);
 		}
 		{
-			btnNewButton = new JButton("Ingresar");
+			btnNewButton = new JButton("Registrar");
 			btnNewButton.addActionListener(this);
-			btnNewButton.setBounds(272, 85, 84, 20);
+			btnNewButton.setBounds(50, 217, 203, 36);
 			contentPanel.add(btnNewButton);
 		}
 		{
 			lblRegistroDelCliente = new JLabel("Registro del Cliente\r\n");
 			lblRegistroDelCliente.setFont(new Font("Tahoma", Font.PLAIN, 20));
-			lblRegistroDelCliente.setBounds(95, 32, 203, 44);
+			lblRegistroDelCliente.setBounds(50, 34, 203, 44);
 			contentPanel.add(lblRegistroDelCliente);
 		}
 		{

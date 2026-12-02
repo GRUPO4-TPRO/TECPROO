@@ -10,7 +10,7 @@ public class Conexion {
 		try {
 			Class.forName("com.mysql.cj.jdbc.Driver");
 			System.out.println("Drive Encontrado");
-			cnx=DriverManager.getConnection("jdbc:mysql://localhost:3306/BD_INVENTARIO_VENTA_FERRETERIA_2026","root","");
+			cnx=DriverManager.getConnection("jdbc:mysql://localhost:3306/BD_INVENTARIO_VENTA_FERRETERIA_2026","root","waza"); //cambiar contra
 			System.out.println("Base de datos conectada");
 		} catch (Exception e) {
 			System.out.println("Error: "+e);

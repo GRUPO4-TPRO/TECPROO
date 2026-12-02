@@ -57,112 +57,112 @@ public class Diseño_Stock extends JFrame implements ActionListener, MouseListen
 	    this.lisV =lisV;
 	    
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-		setBounds(100, 100, 595, 371);
+		setBounds(100, 100, 595, 500);
 		contentPane = new JPanel();
 		contentPane.setBorder(new EmptyBorder(5, 5, 5, 5));
 		setContentPane(contentPane);
 		contentPane.setLayout(null);
 		{
 			txtCod = new JTextField();
-			txtCod.setBounds(89, 52, 96, 18);
+			txtCod.setBounds(123, 31, 96, 18);
 			contentPane.add(txtCod);
 			txtCod.setColumns(10);
 		}
 		{
 			lblNewLabel = new JLabel("Codigo");
-			lblNewLabel.setBounds(23, 55, 44, 12);
+			lblNewLabel.setBounds(25, 34, 80, 12);
 			contentPane.add(lblNewLabel);
 		}
 		{
 			txtNom = new JTextField();
 			txtNom.setColumns(10);
-			txtNom.setBounds(89, 84, 96, 18);
+			txtNom.setBounds(123, 61, 96, 18);
 			contentPane.add(txtNom);
 		}
 		{
 			txtPre = new JTextField();
 			txtPre.setColumns(10);
-			txtPre.setBounds(247, 52, 96, 18);
+			txtPre.setBounds(123, 91, 96, 18);
 			contentPane.add(txtPre);
 		}
 		{
 			txtStock = new JTextField();
 			txtStock.setColumns(10);
-			txtStock.setBounds(247, 84, 96, 18);
+			txtStock.setBounds(336, 31, 96, 18);
 			contentPane.add(txtStock);
 		}
 		{
 			lblNombre = new JLabel("Nombre");
-			lblNombre.setBounds(25, 87, 54, 12);
+			lblNombre.setBounds(25, 58, 80, 12);
 			contentPane.add(lblNombre);
 		}
 		{
 			lblPrecio = new JLabel("Precio");
-			lblPrecio.setBounds(193, 55, 44, 12);
+			lblPrecio.setBounds(25, 87, 80, 12);
 			contentPane.add(lblPrecio);
 		}
 		{
 			lblStock = new JLabel("Stock");
-			lblStock.setBounds(193, 87, 44, 12);
+			lblStock.setBounds(247, 34, 71, 12);
 			contentPane.add(lblStock);
 		}
 		{
 			btnlista = new JButton("Listar");
 			btnlista.addActionListener(this);
-			btnlista.setBounds(10, 109, 84, 29);
+			btnlista.setBounds(12, 127, 84, 29);
 			contentPane.add(btnlista);
 		}
 		{
 			btnAdicion = new JButton("Adicionar");
 			btnAdicion.addActionListener(this);
-			btnAdicion.setBounds(104, 107, 84, 31);
+			btnAdicion.setBounds(108, 126, 111, 31);
 			contentPane.add(btnAdicion);
 		}
 		
 		{
-			btnBuscar = new JButton("<html><center>Buscar<br>por Cod</center></html>");
+			btnBuscar = new JButton("<html><center>Buscar</center></html>");
 			btnBuscar.addActionListener(this);
-			btnBuscar.setBounds(198, 107, 80, 31);
+			btnBuscar.setBounds(330, 126, 80, 31);
 			contentPane.add(btnBuscar);
 		}
 		{
-			btnModificar = new JButton("<html><center>Modificar<br>por Cod</center></html>");
+			btnModificar = new JButton("<html><center>Modificar</center></html>");
 			btnModificar.addActionListener(this);
-			btnModificar.setBounds(288, 107, 84, 31);
+			btnModificar.setBounds(234, 126, 84, 31);
 			contentPane.add(btnModificar);
 		}
 		{
-			btnEliminar = new JButton("<html><center>Eliminar\r\n<br>por Cod</center></html>");
+			btnEliminar = new JButton("<html><center>Eliminar\r\n</center></html>");
 			btnEliminar.addActionListener(this);
-			btnEliminar.setBounds(378, 107, 84, 31);
+			btnEliminar.setBounds(422, 126, 84, 31);
 			contentPane.add(btnEliminar);
 		}
 		{
 			lblStockMinimo = new JLabel("Stock Minimo");
-			lblStockMinimo.setBounds(353, 55, 79, 12);
+			lblStockMinimo.setBounds(237, 64, 96, 12);
 			contentPane.add(lblStockMinimo);
 		}
 		{
 			txtStockMin = new JTextField();
 			txtStockMin.setColumns(10);
-			txtStockMin.setBounds(443, 52, 96, 18);
+			txtStockMin.setBounds(336, 61, 96, 18);
 			contentPane.add(txtStockMin);
 		}
 		{
 			btninformedeStock = new JButton("<html><center>Informe<br>de stock</center></html>");
 			btninformedeStock.addActionListener(this);
-			btninformedeStock.setBounds(472, 105, 96, 35);
+			btninformedeStock.setBounds(297, 414, 119, 45);
 			contentPane.add(btninformedeStock);
 		}
 		{
-			btnirAReportarventas = new JButton("<html><center>Ir a reportar<br>ventas</center></html>");
+			btnirAReportarventas = new JButton("<html><center>Reportar<br>ventas</center></html>");
 			btnirAReportarventas.addActionListener(this);
-			btnirAReportarventas.setBounds(475, 276, 96, 48);
+			btnirAReportarventas.setBounds(440, 412, 128, 48);
 			contentPane.add(btnirAReportarventas);
 		}
 		{
 			scrollPane = new JScrollPane();
-			scrollPane.setBounds(10, 148, 452, 135);
+			scrollPane.setBounds(12, 169, 556, 231);
 			contentPane.add(scrollPane);
 			{
 				txtS = new JTable();
@@ -181,13 +181,13 @@ public class Diseño_Stock extends JFrame implements ActionListener, MouseListen
 		{
 			lblCantProduc = new JLabel("Cantidad de productos:\r\n");
 			lblCantProduc.setFont(new Font("Tahoma", Font.PLAIN, 16));
-			lblCantProduc.setBounds(10, 293, 178, 31);
+			lblCantProduc.setBounds(7, 429, 178, 31);
 			contentPane.add(lblCantProduc);
 		}
 		{
 			btnlimpiarcuadros = new JButton("<html><center>Limpiar<br>cuadros</center></html>");
 			btnlimpiarcuadros.addActionListener(this);
-			btnlimpiarcuadros.setBounds(475, 156, 96, 35);
+			btnlimpiarcuadros.setBounds(460, 32, 96, 35);
 			contentPane.add(btnlimpiarcuadros);
 		}
 		{
@@ -276,6 +276,8 @@ public class Diseño_Stock extends JFrame implements ActionListener, MouseListen
 		
 	}
 	protected void do_btnAdicion_actionPerformed(ActionEvent e) {
+		
+		
 		if(txtCod.getText().trim().isEmpty()|| txtNom.getText().trim().isEmpty()||txtPre.getText().trim().isEmpty()
 				||txtStock.getText().trim().isEmpty()||txtStockMin.getText().trim().isEmpty()){
 			JOptionPane.showMessageDialog(this,"Debes ingresa los datos correspondientes","ADVERTENCIA",JOptionPane.WARNING_MESSAGE);
@@ -287,6 +289,18 @@ public class Diseño_Stock extends JFrame implements ActionListener, MouseListen
 				int stock=Integer.parseInt(txtStock.getText());
 				int stockmin=Integer.parseInt(txtStockMin.getText());
 				ArrayList<Clase_Producto> encontrados = le.Buscar(codigo);
+				
+				// PRECIO NO NEGATIVO
+				if(precio < 0) {
+					JOptionPane.showMessageDialog(this, "El precio no puede ser negativo.");
+					return;
+				} 
+				// STOCK DEBE SER MAYOR AL STOCK MINIMO
+				else if(stock < stockmin) {
+					JOptionPane.showMessageDialog(this, "El stock debe ser mayor o igual al stock mínimo.");
+					return;
+				}
+				
 				if (!encontrados.isEmpty()) {
 				    JOptionPane.showMessageDialog(this, "Ya existe el codigo");
 				} else {
@@ -348,7 +362,13 @@ public class Diseño_Stock extends JFrame implements ActionListener, MouseListen
 			    double pre = Double.parseDouble(txtPre.getText().trim());
 			    int stck = Integer.parseInt(txtStock.getText().trim());
 			    int stckMin = Integer.parseInt(txtStockMin.getText().trim());
-
+			    
+			    // PRECIO NO NEGATIVO
+				if(pre < 0) {
+					JOptionPane.showMessageDialog(this, "El precio no puede ser negativo.");
+					return;
+				} 
+			    
 			    le.Modificar(cod, nom, pre, stck, stckMin);
 			    JOptionPane.showMessageDialog(this, "Producto modificado");
 			    modelostock.setRowCount(0);

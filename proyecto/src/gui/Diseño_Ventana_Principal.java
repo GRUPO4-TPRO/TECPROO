@@ -71,25 +71,25 @@ public class Diseño_Ventana_Principal extends JFrame implements ActionListener 
 			contentPane.add(lblNewLabel);
 		}
 		{
-			btnNewButton = new JButton("<html><center>Ir al registro de<br>mantenimiento del inventario</center></html>\r\n");
+			btnNewButton = new JButton("<html><center>Gestión de<br> inventario</center></html>\r\n");
 			btnNewButton.addActionListener(this);
 			btnNewButton.setBounds(157, 103, 172, 57);
 			contentPane.add(btnNewButton);
 		}
 		{
-			btnIrAReportar = new JButton("Ir al reportar la ventas");
+			btnIrAReportar = new JButton("Registro de ventas");
 			btnIrAReportar.addActionListener(this);
 			btnIrAReportar.setBounds(157, 170, 172, 44);
 			contentPane.add(btnIrAReportar);
 		}
 		{
 			lblNewLabel_1 = new JLabel("");
-			lblNewLabel_1.setIcon(new ImageIcon("C:\\Users\\geron\\eclipse-workspace\\ejercicio1\\Imagen\\logo empresa.jpg"));
+			lblNewLabel_1.setIcon(new ImageIcon(Diseño_Ventana_Principal.class.getResource("/Imagen/logo empresa.jpg")));
 			lblNewLabel_1.setBounds(393, 0, 101, 103);
 			contentPane.add(lblNewLabel_1);
 		}
 		{
-			btnNewButton_1 = new JButton("Ir al historial de ventas");
+			btnNewButton_1 = new JButton("Historial de ventas");
 			btnNewButton_1.addActionListener(this);
 			btnNewButton_1.setBounds(157, 224, 172, 42);
 			contentPane.add(btnNewButton_1);
